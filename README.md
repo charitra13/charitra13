@@ -1,4 +1,13 @@
-<img src="./me-banner.png" alt="Hi, I am Charitra. I love to figure out, build & solve." width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/eagle-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/eagle-light.svg" />
+  <img src="./assets/eagle-dark.svg" alt="A pixel bald eagle on a small floating island reaches a wing out to a commit crate and says: hi, i'm charitra, i build &amp; solve. Its side panel shows its mood, based on how consistent the contributions are, contributions this week, streak and age, read from the contribution graph." width="100%" />
+</picture>
+
+<p align="center">
+  <sub>shipped lately: <a href="https://github.com/charitra13/sarvam-thon">Munshi</a>, <a href="https://github.com/charitra13/file-shredder">File Intelligence</a>, WAID, VibeRec and Git Viz</sub><br />
+  <sub>say hi on <a href="https://twitter.com/bluntchar">x</a>, <a href="https://www.linkedin.com/in/charitrajain13/">linkedin</a> or <a href="https://www.charitrajain.com">charitrajain.com</a></sub>
+</p>
 
 <p align="center">
   <a href="https://www.charitrajain.com"><img src="https://img.shields.io/badge/charitrajain.com-1b1b1b?style=for-the-badge&logo=googlechrome&logoColor=b39ddb" alt="Website" /></a>
