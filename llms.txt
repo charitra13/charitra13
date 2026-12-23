@@ -1,0 +1,42 @@
+# Charitra Jain
+
+> Software engineer and AI builder studying engineering at MIT World Peace University, Pune. Builds web apps, AI tools, native macOS apps and fintech platforms.
+
+Experience:
+
+- Full Stack Dev Intern at Accodyn Technologies: built loan-collection and reporting tools for NBFCs and banks on a production financial platform
+- Joint Secretary, Synapse AI Club: ran ethical AI workshops and built and maintained the club's website
+- Member of the MIT-WPU iOS SDP cohort, building in Swift and SwiftUI
+
+Projects without a public repository linked here:
+
+- WAID: send a link or note on WhatsApp or Telegram and it lands in an AI-organized learning dashboard with summaries, tags, semantic search, goals and reminders (Next.js, Convex, Clerk, LLMs)
+- Collection Management System: multi-tenant loan-recovery platform for banks and NBFCs, with web and mobile apps for collection teams, built at Accodyn (FastAPI, React Native, PostgreSQL)
+- VibeRec: describe a moment and get a playlist that sounds like it, using an explainable hybrid of text-to-audio search and collaborative filtering (Python, FastAPI, CLAP)
+- Krono: macOS menu bar app that tracks time spent on each website and app, with data stored only on the Mac (Swift)
+- Git Viz: learn Git in the browser by running real Git commands in a sandbox and watching the working tree, staging area and commit graph change (TypeScript)
+- Teen Lok: interactive 3D visualization of the Three Worlds of Jain cosmology, modeled on the proportions described in the Tattvārthasūtra (Three.js, WebGL)
+- Track Desk: point-of-sale system for a real stationery store, with role-based access, inventory, orders and thermal receipt printing (Next.js, PostgreSQL)
+- Synapse AI Club Website: the club's research and community platform, running in production (Next.js, MDX)
+
+Tech: TypeScript, React, Next.js, React Native, Tailwind CSS, Python, FastAPI, Swift, PostgreSQL, Supabase, Convex, Vercel.
+
+Open to new opportunities and collaborations.
+
+## Projects
+
+- [Munshi](https://github.com/charitra13/sarvam-thon): hackathon build that turns photos of handwritten invoice slips into digital records, keeps inventory and a customer ledger, and makes Hinglish voice calls for payment follow-ups (Sarvam AI, voice AI, OCR)
+- [File Intelligence](https://github.com/charitra13/file-shredder): native macOS app that builds a private, searchable index of your drives, finds duplicates and large files, and explains what's worth cleaning up, running fully on the Mac (Swift, SwiftUI)
+
+## Profile and contact
+
+- [Website](https://www.charitrajain.com): portfolio
+- [Side projects](https://charitrajain.com/side-projects): more projects on the portfolio site
+- [GitHub](https://github.com/charitra13): public repositories
+- [LinkedIn](https://www.linkedin.com/in/charitrajain13/): professional profile
+- [X](https://twitter.com/bluntchar): @bluntchar
+- [Email](mailto:hi@charitrajain.com): hi@charitrajain.com
+
+## Optional
+
+- [Profile README](https://raw.githubusercontent.com/charitra13/charitra13/main/README.md): the source this file summarizes
