@@ -1,0 +1,37 @@
+# Redraws assets/eagle-light.svg and assets/eagle-dark.svg from Charitra's public
+# contribution graph, and commits them only when the numbers change.
+name: pixel eagle
+
+on:
+  schedule:
+    - cron: "23 */6 * * *"   # every 6 hours
+  workflow_dispatch:
+  push:
+    paths:
+      - "assets/*.py"
+      - ".github/workflows/pixel-eagle.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pixel-eagle
+
+jobs:
+  redraw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Draw the eagle from the contribution graph
+        run: python3 assets/make.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Commit if the SVGs changed
+        run: |
+          git add assets/eagle-light.svg assets/eagle-dark.svg
+          if git diff --cached --quiet; then echo "no change"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "update pixel eagle stats"
+          git push
